@@ -1,16 +1,20 @@
 import React from 'react';
 import Hero from './Hero';
-import Brokerage from './Brokerage';
+import OpenAccount from '../OpenAccount';
+import ChargeAccOpening from './ChargeAccOpening';
+import DematAmc from './DematAMC';
+import ChargeExplained from './ChargeExplained';
+
 
 function PricingPage() {
     return ( 
-        <h1>
-            Pricing
+        <>
             <Hero/>
-            <Brokerage/>
-        </h1>
-        
-
+            <OpenAccount/>
+            <ChargeAccOpening/>
+            <DematAmc/>
+            <ChargeExplained/>
+        </>
      );
 }
 
